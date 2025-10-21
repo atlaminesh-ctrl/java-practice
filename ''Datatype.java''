@@ -1,0 +1,8 @@
+class Datatype{
+public static void main(String[] args){
+ int a=123;
+ long b=9012356123l;
+ long c=a+b;
+System.out.print(c);
+ }
+}
